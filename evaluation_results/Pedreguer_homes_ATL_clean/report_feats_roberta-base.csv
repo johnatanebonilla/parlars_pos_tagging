@@ -1,0 +1,35 @@
+,precision,recall,f1-score,support
+Definite=Def,0.0,0.0,0.0,919.0
+Definite=Ind,0.0,0.0,0.0,214.0
+Gender=Fem,0.0,0.0,0.0,1530.0
+Gender=Masc,0.0,0.0,0.0,1877.0
+Gender=Neut,0.0,0.0,0.0,229.0
+Mood=Cnd,0.0,0.0,0.0,22.0
+Mood=Imp,0.0,0.0,0.0,26.0
+Mood=Ind,0.0,0.0,0.0,1446.0
+Mood=Sub,0.0,0.0,0.0,10.0
+NumType=Ord,0.0,0.0,0.0,4.0
+Number=Plur,0.0,0.0,0.0,1417.0
+Number=Sing,0.0,0.0,0.0,3957.0
+"Number=Sing,Plur",0.0,0.0,0.0,518.0
+Person=1,0.0,0.0,0.0,374.0
+Person=2,0.0,0.0,0.0,196.0
+Person=3,0.0,0.0,0.0,1498.0
+Poss=Yes,0.0,0.0,0.0,55.0
+PronType=Art,0.0,0.0,0.0,1133.0
+PronType=Dem,0.0,0.0,0.0,78.0
+PronType=Int,0.0,0.0,0.0,78.0
+PronType=Prs,0.0,0.0,0.0,55.0
+PronType=Rel,0.0,0.0,0.0,153.0
+Reflex=Yes,0.0,0.0,0.0,102.0
+Tense=Fut,0.0,0.0,0.0,38.0
+Tense=Imp,0.0,0.0,0.0,752.0
+Tense=Past,0.0,0.0,0.0,22.0
+Tense=Pres,0.0,0.0,0.0,644.0
+VerbForm=Ger,0.0,0.0,0.0,56.0
+VerbForm=Inf,0.0,0.0,0.0,292.0
+VerbForm=Part,0.0,0.0,0.0,132.0
+micro avg,0.0,0.0,0.0,17827.0
+macro avg,0.0,0.0,0.0,17827.0
+weighted avg,0.0,0.0,0.0,17827.0
+samples avg,0.0,0.0,0.0,17827.0
