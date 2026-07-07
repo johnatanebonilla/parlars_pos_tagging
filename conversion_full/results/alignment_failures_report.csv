@@ -1,0 +1,3 @@
+MWE_Surface,Dictionary_Segments
+mil nou-cents,"[('Mil', 'NUM', 'mil'), ('nou-cents', 'NUM', 'nou-cents')]"
+l'any passat,"[(""l'(DET, el) +any"", 'NOUN', 'any'), ('passat', 'VERB', 'passar')]"
